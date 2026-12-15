@@ -11,6 +11,5 @@ These days most of my code lives on my work account, [hugohabthroxy](https://git
 - **[XRNewsGlobe](https://github.com/hugohab/XRNewsGlobe).** VR globe on Meta Quest with live news pinned to places and
   binaural audio. Unity 6.
 - **Sign language recognition.** MLP vs CNN on the ASL alphabet, with Dimitrios Kyranos.
-- **Snap Watch.** Emails me when cheap Eurostar Snap tickets show up. Next.js, Supabase.
 
 [hugohab.com](https://hugohab.com)
