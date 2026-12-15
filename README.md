@@ -4,6 +4,8 @@ Engineer who ended up on the business side. I build the internal systems at
 [throxy](https://throxy.com) and run [HABEvents](https://habevents.be), a student
 events company in Leuven.
 
+These days most of my code lives on my work account, [hugohabthroxy](https://github.com/hugohabthroxy).
+
 ### Things I've built
 - **[Freezing of gait cueing](https://github.com/hugohab/TCN-FOG-Cueing-Benchtop)** (master's thesis). Real-time TCN that spots freezing
   of gait in Parkinson's from an ankle sensor and cues through normal earbuds.
@@ -14,4 +16,3 @@ events company in Leuven.
 - **INTERLEUVEN 2026.** Event site plus the scripts behind flyers, video and outreach.
 
 [hugohab.com](https://hugohab.com)
-
