@@ -1,8 +1,7 @@
 # Hi, I'm Hugo
 
 Engineer who ended up on the business side. I build the internal systems at
-[throxy](https://throxy.com) and run [HABEvents](https://habevents.be), a student
-events company in Leuven.
+[throxy](https://throxy.com).
 
 These days most of my code lives on my work account, [hugohabthroxy](https://github.com/hugohabthroxy).
 
@@ -13,6 +12,5 @@ These days most of my code lives on my work account, [hugohabthroxy](https://git
   binaural audio. Unity 6.
 - **Sign language recognition.** MLP vs CNN on the ASL alphabet, with Dimitrios Kyranos.
 - **Snap Watch.** Emails me when cheap Eurostar Snap tickets show up. Next.js, Supabase.
-- **INTERLEUVEN 2026.** Event site plus the scripts behind flyers, video and outreach.
 
 [hugohab.com](https://hugohab.com)
